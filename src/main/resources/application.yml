@@ -4,10 +4,10 @@ spring:
   application:
     name: hailey-project
 
+  config:
+    import: optional:application-secret.yml
+
   datasource:
-    url: jdbc:mysql://localhost:3306/testhailey # jdbc:mysql://[서버주소]:[포트번호]/[DB이름]
-    username: root
-    password: projecttest
     driver-class-name: com.mysql.cj.jdbc.Driver # MySQL드라이브. 각 디비별로 드라이브패키지경로 찾아서 쓰면됨
 
   jpa:
